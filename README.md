@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey there, I'm Prudhvi! 👋
 
-<!--
-**prudhvi916476/prudhvi916476** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my profile! I am on an exciting journey to explore the vast world of **Artificial Intelligence** and **Machine Learning**, while building the **Full-Stack** skills needed to bring my ideas to life.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌟 What I'm focused on:
+* 🤖 **AI & Machine Learning**: Understanding neural networks, dataset training, and LLM integrations.
+* 💻 **Full-Stack Web Dev**: Building responsive frontends and fast backends (FastAPI/React) to interface with models.
+* 🚀 **Always Experimenting**: Coding daily, testing new AI models, and deploying web apps.
+
+### 🛠️ Tech I'm learning & playing with:
+* **AI/ML**: PyTorch / TensorFlow / LLM API integration / Prompt Engineering
+* **Full-Stack**: Python (FastAPI, Streamlit) / JavaScript (React, Node.js)
+* **Tools**: Git / GitHub / VS Code
+
+> *"Training models by day, building web apps by night!"* 🌌
